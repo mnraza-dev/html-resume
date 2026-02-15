@@ -14,7 +14,7 @@ No CSS has been used as per assignment instructions.
 2. Open `index.html` in any browser
 
 ## 📷 Demo
-(Add screenshots here)
+[![image.png](https://i.postimg.cc/Jh2m9QLB/image.png)](https://postimg.cc/d7rzCrDq)
 
 ## 🔗 Live Demo
-(Add deployed link if hosted)
+[html-resume](https://html-resume-woad.vercel.app/)
